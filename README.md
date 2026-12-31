@@ -1,14 +1,11 @@
-# Expense-Tracker
+# Expense-Tracker- Admin login Branch 
 
 ## Description
-A Lightweight web app for tracking expenses. Supports adding, editing, and deleting entries.
+feature branch implementing the administration sign in flow,session/role check and admin-level access.
 
 ## Team Members
 - Vedant Khaire
 - Om Thorat
-- Varkhade Megha
-- Adesh Varal
-- Prasad Thorat
 
 ## Tools & Technologies
 - HTML5
@@ -18,5 +15,5 @@ A Lightweight web app for tracking expenses. Supports adding, editing, and delet
 - Git & Github
 
 ## Branching Strategy
-- main : Stable, review-ready assignment code
-- feature/* : Individual Feature branches 
+- Target Branch : 'main'
+- Current Branch : 'admin-login' 
